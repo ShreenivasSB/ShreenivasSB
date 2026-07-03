@@ -23,10 +23,10 @@
 
 I'm **Shreenivas**, a final-year MCA Data Science student at Dayananda Sagar University, Bangalore (graduating June 2026), actively seeking **Data Analyst / BI Analyst** roles — internships and full-time.
 
-I build **end-to-end analytics systems**: raw data → Python cleaning & EDA → MySQL relational schema → SQL business queries → Power BI dashboards → actionable insight. Every project is grounded in real business questions, not just model accuracy.
+I build **end-to-end analytics systems**: raw data → Python cleaning & EDA → MySQL/BigQuery schema → dbt transformation pipeline → Power BI dashboards → actionable insight. Every project is grounded in real business questions, not just model accuracy.
 
 - 📊 **Core strengths:** EDA, SQL analytics, Power BI dashboarding, RFM segmentation, cohort analysis, business KPI design
-- 🗄️ **Data engineering:** Star schema design, SQLAlchemy ingestion pipelines, window functions, CTEs
+- 🗄️ **Data infrastructure:** Star schema design, SQLAlchemy ingestion, Google BigQuery, dbt (staging → intermediate → marts), window functions, CTEs
 - 📈 **Statistical validation:** Chi-Square tests, T-tests, p-value interpretation for business decisions
 - 🎯 **Goal:** A role where my analysis directly influences product, revenue, or operations strategy
 
@@ -54,6 +54,8 @@ I build **end-to-end analytics systems**: raw data → Python cleaning & EDA →
 **Data Infrastructure**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-CC2927?style=flat-square&logo=python&logoColor=white)
 
 **Dev Tools**
@@ -86,17 +88,24 @@ Full-stack analytics system built on 779,407 cleaned transaction records (UCI On
 
 ---
 
-### 🏦 [BFSI Loan Risk & Portfolio Analytics System](https://github.com/ShreenivasSB)
-> **Banking & Financial Services Analytics | Python · MySQL · Power BI**
+### 🏦 [BFSI Loan Risk & Portfolio Analytics System](https://github.com/ShreenivasSB/BFSI-Loan-Analytics)
+> **Banking & Financial Services Analytics | Python · MySQL · BigQuery · dbt · Power BI**
 
-End-to-end risk analytics system built on ~1.1 million Lending Club loan records, designed to support credit risk and portfolio health decisions for BFSI stakeholders.
+End-to-end risk analytics system built on **1,342,942** real Lending Club loan records, extended with a cloud data warehouse and dbt transformation pipeline.
 
-- Loan default segmentation and risk-tier classification across borrower profiles
-- Portfolio concentration analysis by grade, term, and purpose
-- MySQL star schema with full SQLAlchemy ingestion pipeline
-- SQL analytics library: CTEs, window functions, risk ranking queries
-- Power BI dashboard with loan health KPIs and risk distribution visuals
-- **Stack:** Python · Pandas · NumPy · MySQL · SQLAlchemy · Power BI · NovyPro
+**What the analysis found:**
+- 📉 Grade G loans default at **49.50%** — 8.3× higher than Grade A (5.97%)
+- ⚠️ High Risk tier defaults at **40.59%** vs Low Risk at 10.55% (3.8× multiplier)
+- 🔴 Low income + DTI 25+ segment: **28.03% default rate** — highest-risk borrower cohort
+- 📅 Peak default year: **2016 at 23.15%** — identified via year-over-year LAG analysis
+
+**Technical depth:**
+- 91-column feature set engineered in Python (loan_outcome, risk tiers, DTI/income bands)
+- MySQL star schema (6 tables) + replicated in **Google BigQuery** via dbt
+- **dbt pipeline:** staging → intermediate → marts | **37/37 data quality tests passing**  (not_null, unique, relationships, accepted_values)
+- 6 analytical SQL queries: window functions, CTEs, LAG, cohort analysis, rolling averages
+- 4-page Power BI dashboard reconnected to BigQuery — published on NovyPro
+- **Stack:** Python · Pandas · MySQL · Google BigQuery · dbt 1.11 · Power BI · NovyPro
 
 ---
 
