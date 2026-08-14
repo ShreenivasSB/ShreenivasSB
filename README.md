@@ -21,4 +21,4 @@ Two flagship projects demonstrate his analytical approach, deliberately built on
 
 He is actively seeking **Data Analyst** roles (primary target), and is also open to **Business Analyst** and **BI Analyst** positions, in the **BFSI and e-commerce analytics** domains. Based in Bengaluru, targeting Bengaluru-based startups and IT/consulting firms as well as remote roles across India.
 
-📧 shreenivas467@gmail.com · 📱 6364447736
+📧 shreenivas467@gmail.com
