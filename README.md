@@ -22,4 +22,5 @@ Two flagship projects show my analytical approach, deliberately built on differe
 
 I'm actively seeking **Data Analyst** roles (primary target), and I'm also open to **Business Analyst** and **BI Analyst** positions, in the **BFSI and e-commerce analytics** domains. Based in Bengaluru, targeting Bengaluru-based startups and IT/consulting firms as well as remote roles across India.
 
-📧 shreenivas467@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreenivas-s-b-22b48a31a/)
+[![Email](https://img.shields.io/badge/Email-shreenivas467%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:shreenivas467@gmail.com)
